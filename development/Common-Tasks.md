@@ -1,4 +1,4 @@
-# Basic Steps
+## Basic Steps
 
 These are the basic steps we'll take every time we want to start up our Docker containers:
 
@@ -7,7 +7,7 @@ These are the basic steps we'll take every time we want to start up our Docker c
 3. Start up the VM: `docker-compose up`
 
 
-# Export Database
+## Export Database
 
 After finishing up work that affects you database, i.e. a plugin installation, be sure to always export your database to the `_db` folder using the following steps:
 
@@ -17,7 +17,7 @@ After finishing up work that affects you database, i.e. a plugin installation, b
 
 **Note:** `name-of-mysql-container` can be  found by issuing the command `docker ps`.
 
-# Import Drupal Database
+## Import Drupal Database
 
 1. Go through the [Basic Steps](Common-Tasks#basic-steps) above.
 2. Pull the new commit, `git pull origin branch-name`.
