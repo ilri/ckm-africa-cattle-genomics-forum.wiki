@@ -11,5 +11,5 @@
 3. [Workflow](Workflow)
 4. [Development](Development)
   * [Common Tasks](Common-Tasks)
-  * [Forum](Forum)ā
+  * [Forum](Forum)
   * [Theme](Theme)
